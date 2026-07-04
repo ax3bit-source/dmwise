@@ -2,6 +2,7 @@
 import AuthProvider from '@/components/AuthProvider';
 import '@/styles/globals.css'; // Your Tailwind CSS styles path
 import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata = {
   title: 'DMwise | Meta Automation Hub',
@@ -16,6 +17,7 @@ export default function RootLayout({ children }) {
           {children}
         </AuthProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
